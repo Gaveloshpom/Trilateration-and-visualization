@@ -1,0 +1,28 @@
+﻿{
+  "Stations": [
+    {
+      "Latitude": 50.26,
+      "Longitude": 31.18,
+      "Altitude": 100.0,
+      "Distance": 51000.0
+    },
+    {
+      "Latitude": 50.22,
+      "Longitude": 30.27,
+      "Altitude": 200.0,
+      "Distance": 32290.0
+    },
+    {
+      "Latitude": 50.78,
+      "Longitude": 30.12,
+      "Altitude": 130.0,
+      "Distance": 47000.0
+    },
+    {
+      "Latitude": 50.75,
+      "Longitude": 30.89,
+      "Altitude": 250.0,
+      "Distance": 42500.0
+    }
+  ]
+}
